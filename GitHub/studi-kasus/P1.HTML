@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicruglowskin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Fredoka', sans-serif;
+            background-color: #fce4ec; /* Background warna pink muda */
+            color: #4a4a4a;
+        }
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .header {
+            background-color: #fff;
+        }
+        .btn-primary {
+            background-color: #e07293;
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background-color: #c75a80;
+        }
+        .hero-bg {
+            background-image: url('bg.jpg');
+            background-size: calc(30bb);
+            background-position: center;
+            
+        }
+    </style>
+</head>
+<body class="selection:bg-rose-300 selection:text-white">
+    <header class="bg-white shadow-lg py-4 px-6 fixed top-0 w-full z-10">
+        <nav class="flex justify-between items-center max-w-7xl mx-auto">
+            <div class="text-2xl font-bold text-rose-400">Vicruglowskin</div>
+            <ul class="flex space-x-6 md:space-x-8">
+                <li><a href="#produk" class="text-rose-400 hover:text-rose-600 font-semibold transition-colors duration-300">Produk</a></li>
+                <li><a href="#tips" class="text-rose-400 hover:text-rose-600 font-semibold transition-colors duration-300">Tips</a></li>
+                <li><a href="#galeri" class="text-rose-400 hover:text-rose-600 font-semibold transition-colors duration-300">Galeri</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="h-screen flex items-center justify-center text-center hero-bg mt-16">
+        <div class="bg-black bg-opacity-30 p-8 rounded-xl max-w-4xl mx-auto shadow-2xl">
+            <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-4 animate-fadeIn">Your Vibe, Your Makeup</h1>
+            <p class="text-lg md:text-xl text-white mb-8 max-w-2xl mx-auto animate-fadeIn delay-100">Makeup itu buat seru-seruan! Cari koleksi makeup dan tips biar vibe kamu makin keluar. Siap bikin feed makin estetik!.</p>
+            <a href="#produk" class="inline-block bg-gradient-to-r from-rose-300 to-pink-400 text-white px-8 py-3 rounded-full font-bold shadow-lg hover:from-rose-400 hover:to-pink-500 transition-all duration-300 transform hover:scale-105">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <section id="produk" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-stone-700 mb-12">Produk Best seller</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-pink-50 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 product-card">
+                    <img src="liptint.jpg" alt="Tint Lips Pinkflash" class="w-full h-30 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-rose-500 mb-2">Pinkflash Bubble Glowy Tint</h3>
+                        <p class="text-gray-600 text-sm mb-4">Warna intens, tahan lama, dan tidak membuat bibir kering.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-rose-400 font-bold text-lg">Rp 60.000</span>
+                            <a href="https://id.shp.ee/dhRj83W" target="_blank" class="bg-gradient-to-r from-rose-300 to-pink-400 text-white px-4 py-2 rounded-full text-sm font-semibold hover:from-rose-400 hover:to-pink-500 transition-colors duration-300">Beli</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-pink-50 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 product-card">
+                    <img src="cushion.jpg.jpg" alt="Cushion Barenbliss" class="w-full h-30 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-rose-500 mb-2">Barenbliss Bloomatte Perfect Cushion</h3>
+                        <p class="text-gray-600 text-sm mb-4">Formula ringan, coverage sempurna, untuk kulit tampak mulus.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-rose-400 font-bold text-lg">Rp 129.000</span>
+                            <a href="https://id.shp.ee/yXZHWrL" target="_blank" class="bg-gradient-to-r from-rose-300 to-pink-400 text-white px-4 py-2 rounded-full text-sm font-semibold hover:from-rose-400 hover:to-pink-500 transition-colors duration-300">Beli</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-pink-50 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 product-card">
+                    <img src="eyeshadow.jpg" alt="Gogotales Eyeshadow" class="w-full h-30 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-rose-500 mb-2">Gogotales All in One Eyeshadow SweetHeart</h3>
+                        <p class="text-gray-600 text-sm mb-4">Berbagai pilihan warna untuk kreasi makeup mata tanpa batas.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-rose-400 font-bold text-lg">Rp 72.000</span>
+                            <a href="https://id.shp.ee/ThPz5Z4" target="_blank" class="bg-gradient-to-r from-rose-300 to-pink-400 text-white px-4 py-2 rounded-full text-sm font-semibold hover:from-rose-400 hover:to-pink-500 transition-colors duration-300">Beli</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tips" class="py-10 bg-pink-100">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-stone-700 mb-12">Tips dan Trik Makeup</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold text-rose-500 mb-4">Memilih cushion yang Tepat</h3>
+                    <p class="text-gray-600">Pilih shade cushion yang paling sesuai dengan warna kulit leher, bukan hanya wajah. Ini akan memastikan hasil yang natural dan tidak terlihat belang.</p>
+                    <img src="shade.jpg" alt="Memilih shade yang tepat" class="w-full mt-4 h-auto rounded-lg object-cover">
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold text-rose-500 mb-4">Teknik Aplikasi Liptint</h3>
+                    <p class="text-gray-600">Lembapkan bibir dengan lipbalm terlebih dahulu, jika sudah terasa lembap timpa bibir dengan concealer agar warna liptint lebih keluar, lalu pakai liptint dengan warna yang kamu suka.</p>
+                    <img src="lip.jpg" alt="Teknik liptint" class="w-full mt-4 h-auto rounded-lg object-cover">
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold text-rose-500 mb-4">Riasan Mata untuk Pemula</h3>
+                    <p class="text-gray-600">Mulailah dengan warna netral. Aplikasikan warna terang di kelopak mata, warna sedang di lipatan, dan warna gelap di sudut luar untuk dimensi.</p>
+                    <img src="eye.jpg" alt="Riasan mata" class="w-full mt-4 h-auto rounded-lg object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-stone-700 mb-12">Galeri Inspirasi</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <img src="makeup_1.jpg" alt="Inspiration Look 1" class="w-full h-auto rounded-lg shadow-md">
+                <img src="makeup_2.jpg" alt="Inspiration Look 2" class="w-full h-auto rounded-lg shadow-md">
+                <img src="makeup_3.jpg" alt="Inspiration Look 3" class="w-full h-auto rounded-lg shadow-md">
+                <img src="makeup_4.jpg" alt="Inspiration Look 4" class="w-full h-auto rounded-lg shadow-md">
+                <img src="makeup_5.jpg" alt="Inspiration Look 5" class="w-full h-auto rounded-lg shadow-md">
+                <img src="makeup_6.jpg" alt="Inspiration Look 6" class="w-full h-auto rounded-lg shadow-md">
+                <img src="makeup_7.jpg" alt="Inspiration Look 7" class="w-full h-auto rounded-lg shadow-md">
+                <img src="makeup_8.jpg" alt="Inspiration Look 8" class="w-full h-auto rounded-lg shadow-md">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-700 text-white py-8 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <p>&copy; 2025 Vicruglowskin. Semua Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+</body>
+</html>
